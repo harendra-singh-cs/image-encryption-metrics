@@ -58,9 +58,9 @@ The header of each file says how to compile and run it.
 
 The USC-SIPI images are not included, because most of them are under the copyright of others. The five images in `HybridImageCipher/images` come from the scikit-image collection: `camera` (by Lav Varshney), `brick`, `grass` and `gravel` are CC0, and `tissue_rgb` has no known copyright restrictions.
 
-## License
+## Copyright
 
-The code is under the MIT License, see `LICENSE`. The sample images in `HybridImageCipher/images` keep the terms stated above.
+Copyright (c) 2026 Harendra Singh. All rights reserved. The code is provided for viewing and for checking the results of the paper; for that purpose it may be downloaded and run without changes. Any other use needs written permission, see `LICENSE`. The sample images in `HybridImageCipher/images` keep the terms stated above.
 
 ## Contact
 
